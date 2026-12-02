@@ -1,10 +1,10 @@
-# 交易晨报 · 2026-11-28
+# 交易晨报 · 2026-12-03
 
 状态：部分资料缺失
 
-美股交易日：2026-11-27  
-实际生成：2026-11-28T08:17:31.599765+00:00  
-行情截至：2026-11-28T08:17:31.599765+00:00  
+美股交易日：2026-12-02  
+实际生成：2026-12-02T21:54:09.519381+00:00  
+行情截至：2026-12-02T21:54:09.519381+00:00  
 最近成功更新：—
 
 > 本期资料不完整。报告日期不代表缺失行情已更新，详见数据缺失说明。
@@ -13,18 +13,18 @@
 
 | 标的 | 价格 / 美元 | 日变动 | 成交量 | 行情时点 | 来源 |
 | --- | ---: | ---: | ---: | --- | --- |
-| MU | $646.95 | +7.60% | 26,904,909 | 2026-11-27T18:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=3mo&includePrePost=false>) |
-| MRNA | $228.64 | +3.53% | 4,058,066 | 2026-11-27T18:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&range=3mo&includePrePost=false>) |
-| SPY | $728.32 | +1.62% | 40,442,229 | 2026-11-27T18:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=3mo&includePrePost=false>) |
-| QQQ | $650.99 | +2.69% | 35,503,690 | 2026-11-27T18:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=1d&range=3mo&includePrePost=false>) |
-| SOXX | $134.07 | +4.76% | 38,944,258 | 2026-11-27T18:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=3mo&includePrePost=false>) |
+| MU | $719.51 | -1.65% | 31,980,304 | 2026-12-02T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=3mo&includePrePost=false>) |
+| MRNA | $252.67 | +5.93% | 9,026,167 | 2026-12-02T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&range=3mo&includePrePost=false>) |
+| SPY | $738.86 | -0.03% | 32,446,810 | 2026-12-02T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=3mo&includePrePost=false>) |
+| QQQ | $666.26 | -0.56% | 34,973,547 | 2026-12-02T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=1d&range=3mo&includePrePost=false>) |
+| SOXX | $141.16 | -2.55% | 31,528,742 | 2026-12-02T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=3mo&includePrePost=false>) |
 
 ## 黄金与布伦特 · 期货口径
 
 | 标的 | 价格 / 美元 | 日变动 | 成交量 | 行情时点 | 来源 |
 | --- | ---: | ---: | ---: | --- | --- |
-| GC=F | $3,668.50 | +3.75% | 228,331 | 2026-11-27T19:44:58+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo&includePrePost=false>) |
-| BZ=F | $90.84 | -3.98% | 40,534 | 2026-11-27T19:44:58+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&range=3mo&includePrePost=false>) |
+| GC=F | $3,686.20 | +1.61% | 128,496 | 2026-12-02T21:43:59+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo&includePrePost=false>) |
+| BZ=F | $93.05 | -1.84% | 23,880 | 2026-12-02T21:44:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&range=3mo&includePrePost=false>) |
 
 期货不等于现货；合约换月可能影响价格及收益可比性。
 
@@ -34,21 +34,20 @@ Yahoo 当日涨幅榜最多 250 个样本中符合条件的前 10
 
 | # | 股票 | 收盘价 | 涨幅 | 成交量 | 成交额 / 美元 | 市值 / 美元 | 催化 / 来源 |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | XP · XP Inc. | $16.99 | +18.07% | 23,920,261 | $406,405,234.39（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $8,423,278,592.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 2 | VERA · Vera Therapeutics, Inc. | $34.26 | +16.14% | 2,804,003 | $96,065,142.78（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,476,955,648.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 3 | SNDK · Sandisk Corporation | $85.36 | +15.96% | 97,928,204 | $8,359,151,493.44（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $97,166,557,184.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 4 | AYA · Aya Gold &amp; Silver Inc. | $22.84 | +15.01% | 1,292,411 | $29,518,667.24（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $3,293,422,080.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 5 | COHR · Coherent Corp. | $223.79 | +14.07% | 7,155,447 | $1,601,317,484.13（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $44,077,379,584.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 6 | AXTI · AXT, Inc. | $36.37 | +13.73% | 8,038,778 | $292,370,355.86（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,390,321,920.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 7 | ELPC · Companhia Paranaense de Energia | $11.71 | +13.36% | 567,142 | $6,641,232.82（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $8,693,534,720.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 8 | SA · Seabridge Gold Inc. | $21.52 | +13.32% | 794,536 | $17,098,414.72（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,325,878,528.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 9 | SKE · Skeena Resources Limited | $29.14 | +12.38% | 436,418 | $12,717,220.52（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $3,661,267,456.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 10 | ANT · Anthropic, PBC Class A Common Stock | $91.88 | +10.98% | 143,747,654 | $13,207,534,449.52（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $1,228,127,076,352.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 1 | MAAS · Maase Inc. | $12.83 | +26.78% | 196,097 | $2,515,924.51（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $5,673,687,552.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 2 | SMMT · Summit Therapeutics Inc. | $27.69 | +17.93% | 25,668,526 | $710,761,484.94（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $22,145,462,272.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 3 | ARGX · argenx SE | $1,145.67 | +16.10% | 1,187,444 | $1,360,418,967.48（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $72,046,690,304.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 4 | GTLB · GitLab Inc. | $53.71 | +12.91% | 20,065,608 | $1,077,723,805.68（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $8,948,891,648.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 5 | QNT · Quantinuum Inc. | $43.99 | +12.19% | 3,642,714 | $160,242,988.86（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $11,784,667,136.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 6 | MWH · SOLV Energy, Inc. | $31.59 | +12.06% | 5,351,954 | $169,068,226.86（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $6,403,585,536.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 7 | PBLS · Parabilis Medicines, Inc. | $41.06 | +11.85% | 1,062,504 | $43,626,414.24（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $5,143,086,592.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 8 | PTRN · Pattern Group Inc. | $23.75 | +11.19% | 2,503,289 | $59,453,113.75（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $4,196,641,792.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 9 | PI · Impinj, Inc. | $190.49 | +10.86% | 496,949 | $94,663,815.01（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $5,878,441,472.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 10 | LYCA · Lycia Therapeutics, Inc. | $37.81 | +10.69% | 572,483 | $21,645,582.23（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,180,902,144.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
 
 - 仅为 Yahoo day\_gainers 有限样本，不能称为过滤后的全市场前 10。
 - EQUITY 分类包含普通股和 ADR，但不能完全识别优先股等特殊证券；需核查证券类型。
 - 公司行动可能造成异常涨幅；未核实上涨催化时不推断基本面或机构操纵。
-- 有 1 条样本因字段缺失、无效或时间异常被排除。
 
 ## 新闻与影响
 
