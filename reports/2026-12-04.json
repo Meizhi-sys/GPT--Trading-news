@@ -1,0 +1,932 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-04",
+  "session_date": "2026-12-03",
+  "generated_at": "2026-12-04T01:21:10.886957+00:00",
+  "market_data": {
+    "as_of": "2026-12-04T01:21:10.886957+00:00",
+    "equities": [],
+    "commodities": [
+      {
+        "symbol": "GC=F",
+        "price": 3772.4,
+        "previous_close": 3679.5,
+        "change_percent": 2.52479956515832,
+        "volume": 7070,
+        "market_time": "2026-12-04T01:11:07+00:00",
+        "market_date": "2026-12-03",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo&includePrePost=false",
+        "currency": "USD",
+        "exchange_timezone": "America/New_York",
+        "price_basis": "常规时段最新报价；历史日线未复权，非实时性承诺",
+        "previous_close_method": "同一接口最近前一交易日的未复权收盘价",
+        "history": [
+          {
+            "date": "2026-09-03",
+            "close": 4539.89990234375,
+            "volume": 209167
+          },
+          {
+            "date": "2026-09-04",
+            "close": 4476.60009765625,
+            "volume": 189656
+          },
+          {
+            "date": "2026-09-08",
+            "close": 4439.0,
+            "volume": 217162
+          },
+          {
+            "date": "2026-09-09",
+            "close": 4460.7001953125,
+            "volume": 164390
+          },
+          {
+            "date": "2026-09-10",
+            "close": 4407.2998046875,
+            "volume": 201300
+          },
+          {
+            "date": "2026-09-11",
+            "close": 4408.89990234375,
+            "volume": 187975
+          },
+          {
+            "date": "2026-09-14",
+            "close": 4351.89990234375,
+            "volume": 164499
+          },
+          {
+            "date": "2026-09-15",
+            "close": 4332.7998046875,
+            "volume": 146019
+          },
+          {
+            "date": "2026-09-16",
+            "close": 4387.5,
+            "volume": 249081
+          },
+          {
+            "date": "2026-09-17",
+            "close": 4399.7001953125,
+            "volume": 169188
+          },
+          {
+            "date": "2026-09-18",
+            "close": 4424.89990234375,
+            "volume": 142919
+          },
+          {
+            "date": "2026-09-21",
+            "close": 4383.89990234375,
+            "volume": 138203
+          },
+          {
+            "date": "2026-09-22",
+            "close": 4376.39990234375,
+            "volume": 178132
+          },
+          {
+            "date": "2026-09-23",
+            "close": 4318.39990234375,
+            "volume": 143873
+          },
+          {
+            "date": "2026-09-24",
+            "close": 4298.0,
+            "volume": 164814
+          },
+          {
+            "date": "2026-09-25",
+            "close": 4321.2001953125,
+            "volume": 140092
+          },
+          {
+            "date": "2026-09-28",
+            "close": 4168.39990234375,
+            "volume": 229031
+          },
+          {
+            "date": "2026-09-29",
+            "close": 4179.7001953125,
+            "volume": 149747
+          },
+          {
+            "date": "2026-09-30",
+            "close": 4186.7001953125,
+            "volume": 156277
+          },
+          {
+            "date": "2026-10-01",
+            "close": 4202.2998046875,
+            "volume": 130846
+          },
+          {
+            "date": "2026-10-02",
+            "close": 4162.2998046875,
+            "volume": 169001
+          },
+          {
+            "date": "2026-10-05",
+            "close": 4156.7998046875,
+            "volume": 112195
+          },
+          {
+            "date": "2026-10-06",
+            "close": 4187.10009765625,
+            "volume": 121934
+          },
+          {
+            "date": "2026-10-07",
+            "close": 4140.7001953125,
+            "volume": 163894
+          },
+          {
+            "date": "2026-10-08",
+            "close": 4157.0,
+            "volume": 148432
+          },
+          {
+            "date": "2026-10-09",
+            "close": 4216.2998046875,
+            "volume": 134612
+          },
+          {
+            "date": "2026-10-12",
+            "close": 4190.60009765625,
+            "volume": 102772
+          },
+          {
+            "date": "2026-10-13",
+            "close": 4177.2998046875,
+            "volume": 124779
+          },
+          {
+            "date": "2026-10-14",
+            "close": 4107.89990234375,
+            "volume": 191279
+          },
+          {
+            "date": "2026-10-15",
+            "close": 4170.10009765625,
+            "volume": 159510
+          },
+          {
+            "date": "2026-10-16",
+            "close": 4181.10009765625,
+            "volume": 137939
+          },
+          {
+            "date": "2026-10-19",
+            "close": 4160.10009765625,
+            "volume": 123741
+          },
+          {
+            "date": "2026-10-20",
+            "close": 4142.60009765625,
+            "volume": 161101
+          },
+          {
+            "date": "2026-10-21",
+            "close": 4150.0,
+            "volume": 149523
+          },
+          {
+            "date": "2026-10-22",
+            "close": 4060.39990234375,
+            "volume": 214607
+          },
+          {
+            "date": "2026-10-23",
+            "close": 4007.89990234375,
+            "volume": 180320
+          },
+          {
+            "date": "2026-10-26",
+            "close": 4038.39990234375,
+            "volume": 126007
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4074.60009765625,
+            "volume": 139103
+          },
+          {
+            "date": "2026-10-28",
+            "close": 4051.60009765625,
+            "volume": 151463
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4031.39990234375,
+            "volume": 142006
+          },
+          {
+            "date": "2026-10-30",
+            "close": 3898.89990234375,
+            "volume": 237470
+          },
+          {
+            "date": "2026-11-02",
+            "close": 3969.60009765625,
+            "volume": 172512
+          },
+          {
+            "date": "2026-11-03",
+            "close": 3940.39990234375,
+            "volume": 163000
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4073.0,
+            "volume": 232561
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4113.5,
+            "volume": 215643
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4074.89990234375,
+            "volume": 178024
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4114.5,
+            "volume": 190642
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4030.199951171875,
+            "volume": 196165
+          },
+          {
+            "date": "2026-11-11",
+            "close": 4000.5,
+            "volume": 132437
+          },
+          {
+            "date": "2026-11-12",
+            "close": 3885.300048828125,
+            "volume": 229442
+          },
+          {
+            "date": "2026-11-13",
+            "close": 3886.300048828125,
+            "volume": 155960
+          },
+          {
+            "date": "2026-11-16",
+            "close": 3853.0,
+            "volume": 164010
+          },
+          {
+            "date": "2026-11-17",
+            "close": 3864.199951171875,
+            "volume": 160399
+          },
+          {
+            "date": "2026-11-18",
+            "close": 3741.89990234375,
+            "volume": 244253
+          },
+          {
+            "date": "2026-11-19",
+            "close": 3685.5,
+            "volume": 203702
+          },
+          {
+            "date": "2026-11-20",
+            "close": 3515.39990234375,
+            "volume": 336479
+          },
+          {
+            "date": "2026-11-23",
+            "close": 3651.39990234375,
+            "volume": 263138
+          },
+          {
+            "date": "2026-11-24",
+            "close": 3561.89990234375,
+            "volume": 221635
+          },
+          {
+            "date": "2026-11-25",
+            "close": 3535.800048828125,
+            "volume": 124601
+          },
+          {
+            "date": "2026-11-27",
+            "close": 3639.60009765625,
+            "volume": 234292
+          },
+          {
+            "date": "2026-11-30",
+            "close": 3665.800048828125,
+            "volume": 132637
+          },
+          {
+            "date": "2026-12-01",
+            "close": 3627.699951171875,
+            "volume": 144623
+          },
+          {
+            "date": "2026-12-02",
+            "close": 3679.5,
+            "volume": 144623
+          },
+          {
+            "date": "2026-12-03",
+            "close": 3772.39990234375,
+            "volume": 7070
+          }
+        ],
+        "limitations": [
+          "未复权历史价格可能受拆股、分红等公司行动影响；需核查后判断长期趋势。",
+          "期货报价，非现货；所示代码可能随近月合约切换，换月前后不具备连续收益可比性，不据此计算周收益或连续趋势。",
+          "该连续代码未提供已核实的具体合约月份，不作为特定月份合约结算价。"
+        ],
+        "instrument_type": "futures",
+        "label": "黄金期货",
+        "unit": "美元/金衡盎司",
+        "contract_month": null
+      },
+      {
+        "symbol": "BZ=F",
+        "price": 90.42,
+        "previous_close": 95.33000183105469,
+        "change_percent": -5.150531560626915,
+        "volume": 130,
+        "market_time": "2026-12-04T01:09:05+00:00",
+        "market_date": "2026-12-03",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&range=3mo&includePrePost=false",
+        "currency": "USD",
+        "exchange_timezone": "America/New_York",
+        "price_basis": "常规时段最新报价；历史日线未复权，非实时性承诺",
+        "previous_close_method": "同一接口最近前一交易日的未复权收盘价",
+        "history": [
+          {
+            "date": "2026-09-03",
+            "close": 95.5199966430664,
+            "volume": 48231
+          },
+          {
+            "date": "2026-09-04",
+            "close": 96.27999877929688,
+            "volume": 35106
+          },
+          {
+            "date": "2026-09-08",
+            "close": 97.91999816894531,
+            "volume": 71135
+          },
+          {
+            "date": "2026-09-09",
+            "close": 101.20999908447266,
+            "volume": 51567
+          },
+          {
+            "date": "2026-09-10",
+            "close": 107.62999725341797,
+            "volume": 72538
+          },
+          {
+            "date": "2026-09-11",
+            "close": 104.61000061035156,
+            "volume": 61285
+          },
+          {
+            "date": "2026-09-14",
+            "close": 105.68000030517578,
+            "volume": 69743
+          },
+          {
+            "date": "2026-09-15",
+            "close": 108.75,
+            "volume": 51174
+          },
+          {
+            "date": "2026-09-16",
+            "close": 105.83000183105469,
+            "volume": 52162
+          },
+          {
+            "date": "2026-09-17",
+            "close": 104.81999969482422,
+            "volume": 50042
+          },
+          {
+            "date": "2026-09-18",
+            "close": 103.87000274658203,
+            "volume": 37226
+          },
+          {
+            "date": "2026-09-21",
+            "close": 100.33999633789062,
+            "volume": 36907
+          },
+          {
+            "date": "2026-09-22",
+            "close": 99.25,
+            "volume": 47365
+          },
+          {
+            "date": "2026-09-23",
+            "close": 103.08000183105469,
+            "volume": 51561
+          },
+          {
+            "date": "2026-09-24",
+            "close": 106.5999984741211,
+            "volume": 57116
+          },
+          {
+            "date": "2026-09-25",
+            "close": 104.31999969482422,
+            "volume": 28791
+          },
+          {
+            "date": "2026-09-28",
+            "close": 105.27999877929688,
+            "volume": 15803
+          },
+          {
+            "date": "2026-09-29",
+            "close": 102.58999633789062,
+            "volume": 11974
+          },
+          {
+            "date": "2026-09-30",
+            "close": 103.52999877929688,
+            "volume": 53689
+          },
+          {
+            "date": "2026-10-01",
+            "close": 102.30999755859375,
+            "volume": 54607
+          },
+          {
+            "date": "2026-10-02",
+            "close": 102.25,
+            "volume": 52755
+          },
+          {
+            "date": "2026-10-05",
+            "close": 100.31999969482422,
+            "volume": 39826
+          },
+          {
+            "date": "2026-10-06",
+            "close": 100.58000183105469,
+            "volume": 43157
+          },
+          {
+            "date": "2026-10-07",
+            "close": 100.19999694824219,
+            "volume": 47830
+          },
+          {
+            "date": "2026-10-08",
+            "close": 104.27999877929688,
+            "volume": 47377
+          },
+          {
+            "date": "2026-10-09",
+            "close": 104.72000122070312,
+            "volume": 28889
+          },
+          {
+            "date": "2026-10-12",
+            "close": 106.6500015258789,
+            "volume": 34229
+          },
+          {
+            "date": "2026-10-13",
+            "close": 105.69000244140625,
+            "volume": 37813
+          },
+          {
+            "date": "2026-10-14",
+            "close": 106.05999755859375,
+            "volume": 38456
+          },
+          {
+            "date": "2026-10-15",
+            "close": 105.91999816894531,
+            "volume": 54248
+          },
+          {
+            "date": "2026-10-16",
+            "close": 109.86000061035156,
+            "volume": 38108
+          },
+          {
+            "date": "2026-10-19",
+            "close": 109.55000305175781,
+            "volume": 34218
+          },
+          {
+            "date": "2026-10-20",
+            "close": 108.79000091552734,
+            "volume": 50349
+          },
+          {
+            "date": "2026-10-21",
+            "close": 108.81999969482422,
+            "volume": 41267
+          },
+          {
+            "date": "2026-10-22",
+            "close": 113.16999816894531,
+            "volume": 38160
+          },
+          {
+            "date": "2026-10-23",
+            "close": 116.72000122070312,
+            "volume": 28301
+          },
+          {
+            "date": "2026-10-26",
+            "close": 115.80999755859375,
+            "volume": 20153
+          },
+          {
+            "date": "2026-10-27",
+            "close": 113.87999725341797,
+            "volume": 22369
+          },
+          {
+            "date": "2026-10-28",
+            "close": 115.31999969482422,
+            "volume": 12712
+          },
+          {
+            "date": "2026-10-29",
+            "close": 114.87999725341797,
+            "volume": 6774
+          },
+          {
+            "date": "2026-10-30",
+            "close": 117.63999938964844,
+            "volume": 38318
+          },
+          {
+            "date": "2026-11-02",
+            "close": 104.7699966430664,
+            "volume": 54347
+          },
+          {
+            "date": "2026-11-03",
+            "close": 103.5999984741211,
+            "volume": 60942
+          },
+          {
+            "date": "2026-11-04",
+            "close": 94.62000274658203,
+            "volume": 64348
+          },
+          {
+            "date": "2026-11-05",
+            "close": 98.29000091552734,
+            "volume": 53411
+          },
+          {
+            "date": "2026-11-06",
+            "close": 98.31999969482422,
+            "volume": 39623
+          },
+          {
+            "date": "2026-11-09",
+            "close": 92.56999969482422,
+            "volume": 49221
+          },
+          {
+            "date": "2026-11-10",
+            "close": 91.48999786376953,
+            "volume": 40232
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.76000213623047,
+            "volume": 26842
+          },
+          {
+            "date": "2026-11-12",
+            "close": 95.81999969482422,
+            "volume": 35151
+          },
+          {
+            "date": "2026-11-13",
+            "close": 95.83999633789062,
+            "volume": 24085
+          },
+          {
+            "date": "2026-11-16",
+            "close": 92.44000244140625,
+            "volume": 21221
+          },
+          {
+            "date": "2026-11-17",
+            "close": 93.13999938964844,
+            "volume": 24224
+          },
+          {
+            "date": "2026-11-18",
+            "close": 91.94999694824219,
+            "volume": 24739
+          },
+          {
+            "date": "2026-11-19",
+            "close": 91.9800033569336,
+            "volume": 22334
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.56999969482422,
+            "volume": 22746
+          },
+          {
+            "date": "2026-11-23",
+            "close": 89.37000274658203,
+            "volume": 22160
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.4000015258789,
+            "volume": 20934
+          },
+          {
+            "date": "2026-11-25",
+            "close": 94.61000061035156,
+            "volume": 19622
+          },
+          {
+            "date": "2026-11-27",
+            "close": 95.44000244140625,
+            "volume": 10979
+          },
+          {
+            "date": "2026-11-30",
+            "close": 95.66000366210938,
+            "volume": 28660
+          },
+          {
+            "date": "2026-12-01",
+            "close": 94.79000091552734,
+            "volume": 26281
+          },
+          {
+            "date": "2026-12-02",
+            "close": 95.33000183105469,
+            "volume": 26281
+          },
+          {
+            "date": "2026-12-03",
+            "close": 90.41999816894531,
+            "volume": 130
+          }
+        ],
+        "limitations": [
+          "未复权历史价格可能受拆股、分红等公司行动影响；需核查后判断长期趋势。",
+          "期货报价，非现货；所示代码可能随近月合约切换，换月前后不具备连续收益可比性，不据此计算周收益或连续趋势。",
+          "该连续代码未提供已核实的具体合约月份，不作为特定月份合约结算价。"
+        ],
+        "instrument_type": "futures",
+        "label": "布伦特原油期货",
+        "unit": "美元/桶",
+        "contract_month": null
+      }
+    ],
+    "gainers": {
+      "scope": "Yahoo 当日涨幅榜最多 250 个样本中符合条件的前 10",
+      "filters": {
+        "minimum_price_usd": 10,
+        "quote_type": "EQUITY",
+        "exchanges": [
+          "ASE",
+          "NCM",
+          "NGM",
+          "NMS",
+          "NYQ"
+        ],
+        "session": "regular"
+      },
+      "rows": [
+        {
+          "symbol": "NTSK",
+          "name": "Netskope, Inc.",
+          "price": 37.03,
+          "previous_close": 28.32,
+          "change_percent": 30.75564971751412,
+          "volume": 28262661,
+          "market_time": "2026-12-03T21:00:01+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NMS",
+          "market_cap": 15130003456.0,
+          "estimated_turnover_usd": 1046566336.83,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "QNT",
+          "name": "Quantinuum Inc.",
+          "price": 56.15,
+          "previous_close": 43.99,
+          "change_percent": 27.642646055921794,
+          "volume": 12158508,
+          "market_time": "2026-12-03T21:00:00+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NGM",
+          "market_cap": 15042260992.0,
+          "estimated_turnover_usd": 682700224.1999999,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "IONQ",
+          "name": "IonQ, Inc.",
+          "price": 34.64,
+          "previous_close": 28.79,
+          "change_percent": 20.319555401180978,
+          "volume": 81799464,
+          "market_time": "2026-12-03T21:00:03+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NYQ",
+          "market_cap": 16034228224.0,
+          "estimated_turnover_usd": 2833533432.96,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "BIIB",
+          "name": "Biogen Inc.",
+          "price": 308.25,
+          "previous_close": 259.67,
+          "change_percent": 18.708360611545416,
+          "volume": 5834839,
+          "market_time": "2026-12-03T21:00:01+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NMS",
+          "market_cap": 45565583360.0,
+          "estimated_turnover_usd": 1798589121.75,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "FFIV",
+          "name": "F5, Inc.",
+          "price": 391.9,
+          "previous_close": 331.72,
+          "change_percent": 18.14180634269864,
+          "volume": 2850316,
+          "market_time": "2026-12-03T21:00:01+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NMS",
+          "market_cap": 22313252864.0,
+          "estimated_turnover_usd": 1117038840.3999999,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "LSCC",
+          "name": "Lattice Semiconductor Corporation",
+          "price": 143.97,
+          "previous_close": 121.92,
+          "change_percent": 18.085629921259837,
+          "volume": 11126676,
+          "market_time": "2026-12-03T21:00:01+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NMS",
+          "market_cap": 20476233728.0,
+          "estimated_turnover_usd": 1601907543.72,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "SAIL",
+          "name": "SailPoint, Inc.",
+          "price": 27.46,
+          "previous_close": 23.34,
+          "change_percent": 17.652099400171384,
+          "volume": 10168631,
+          "market_time": "2026-12-03T21:00:00+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NMS",
+          "market_cap": 15677232128.0,
+          "estimated_turnover_usd": 279230607.26,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "RBRK",
+          "name": "Rubrik, Inc.",
+          "price": 118.74,
+          "previous_close": 102.01,
+          "change_percent": 16.400352906577776,
+          "volume": 6986898,
+          "market_time": "2026-12-03T21:00:02+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NYQ",
+          "market_cap": 24440082432.0,
+          "estimated_turnover_usd": 829624268.52,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "RGTI",
+          "name": "Rigetti Computing, Inc.",
+          "price": 12.03,
+          "previous_close": 10.36,
+          "change_percent": 16.119691119691115,
+          "volume": 60626121,
+          "market_time": "2026-12-03T21:00:00+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NCM",
+          "market_cap": 4123679488.0,
+          "estimated_turnover_usd": 729332235.63,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        },
+        {
+          "symbol": "QLYS",
+          "name": "Qualys, Inc.",
+          "price": 243.7,
+          "previous_close": 211.24,
+          "change_percent": 15.366407877295952,
+          "volume": 1161818,
+          "market_time": "2026-12-03T21:00:00+00:00",
+          "market_date": "2026-12-03",
+          "source_url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250",
+          "currency": "USD",
+          "exchange": "NMS",
+          "market_cap": 8507424768.0,
+          "estimated_turnover_usd": 283135046.59999996,
+          "turnover_basis": "收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额",
+          "catalyst": "未核实；不因涨幅推断上涨原因",
+          "security_type": "Yahoo EQUITY 分类，普通股/ADR 身份仍需单独核实"
+        }
+      ],
+      "limitations": [
+        "仅为 Yahoo day_gainers 有限样本，不能称为过滤后的全市场前 10。",
+        "EQUITY 分类包含普通股和 ADR，但不能完全识别优先股等特殊证券；需核查证券类型。",
+        "公司行动可能造成异常涨幅；未核实上涨催化时不推断基本面或机构操纵。"
+      ]
+    },
+    "errors": [
+      "MU：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=3mo&includePrePost=false",
+      "MRNA：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&range=3mo&includePrePost=false",
+      "SPY：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=3mo&includePrePost=false",
+      "QQQ：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=1d&range=3mo&includePrePost=false",
+      "SOXX：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=3mo&includePrePost=false"
+    ]
+  },
+  "news": {
+    "items": [],
+    "errors": [
+      "缺少 OPENAI_API_KEY：请在 GitHub Actions Secrets 安全配置；未生成新闻摘要。"
+    ],
+    "warnings": [
+      "新闻为 AI 辅助摘要；引用匹配仅证明搜索工具返回过该链接，不代表独立核实全文，请核对原文。"
+    ]
+  },
+  "errors": [
+    "MU：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=3mo&includePrePost=false",
+    "MRNA：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&range=3mo&includePrePost=false",
+    "SPY：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=3mo&includePrePost=false",
+    "QQQ：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=1d&range=3mo&includePrePost=false",
+    "SOXX：最新历史日线与行情日期不一致；来源 https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=3mo&includePrePost=false",
+    "本期重点股票行情缺失。",
+    "缺少 OPENAI_API_KEY：请在 GitHub Actions Secrets 安全配置；未生成新闻摘要。",
+    "本期未取得可引用的新闻分析。"
+  ],
+  "status": "partial",
+  "last_success_at": null
+}
