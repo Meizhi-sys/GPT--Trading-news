@@ -1,10 +1,10 @@
-# 交易晨报 · 2026-12-19
+# 交易晨报 · 2026-12-22
 
 状态：部分资料缺失
 
-美股交易日：2026-12-18  
-实际生成：2026-12-19T05:36:14.537869+00:00  
-行情截至：2026-12-19T05:36:14.537869+00:00  
+美股交易日：2026-12-21  
+实际生成：2026-12-22T06:56:12.100428+00:00  
+行情截至：2026-12-22T06:56:12.100428+00:00  
 最近成功更新：—
 
 > 本期资料不完整。报告日期不代表缺失行情已更新，详见数据缺失说明。
@@ -13,18 +13,18 @@
 
 | 标的 | 价格 / 美元 | 日变动 | 成交量 | 行情时点 | 来源 |
 | --- | ---: | ---: | ---: | --- | --- |
-| MU | $806.37 | -6.22% | 69,795,882 | 2026-12-18T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=3mo&includePrePost=false>) |
-| MRNA | $240.76 | -0.53% | 22,292,113 | 2026-12-18T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&range=3mo&includePrePost=false>) |
-| SPY | $727.39 | +1.15% | 99,914,002 | 2026-12-18T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=3mo&includePrePost=false>) |
-| QQQ | $677.90 | +1.57% | 62,632,139 | 2026-12-18T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=1d&range=3mo&includePrePost=false>) |
-| SOXX | $148.74 | -0.03% | 37,820,692 | 2026-12-18T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=3mo&includePrePost=false>) |
+| MU | $800.00 | -0.79% | 28,363,057 | 2026-12-21T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=3mo&includePrePost=false>) |
+| MRNA | $245.66 | +2.04% | 8,418,070 | 2026-12-21T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&range=3mo&includePrePost=false>) |
+| SPY | $731.48 | +0.56% | 49,000,745 | 2026-12-21T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=3mo&includePrePost=false>) |
+| QQQ | $677.99 | +0.01% | 43,133,977 | 2026-12-21T21:00:01+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=1d&range=3mo&includePrePost=false>) |
+| SOXX | $147.52 | -0.82% | 40,320,869 | 2026-12-21T21:00:00+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=3mo&includePrePost=false>) |
 
 ## 黄金与布伦特 · 期货口径
 
 | 标的 | 价格 / 美元 | 日变动 | 成交量 | 行情时点 | 来源 |
 | --- | ---: | ---: | ---: | --- | --- |
-| GC=F | $3,677.90 | -1.52% | 102,037 | 2026-12-18T21:59:56+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo&includePrePost=false>) |
-| BZ=F | $87.80 | -2.07% | 33,201 | 2026-12-18T21:59:30+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&range=3mo&includePrePost=false>) |
+| GC=F | $3,611.30 | -0.68% | 24,824 | 2026-12-22T06:46:05+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo&includePrePost=false>) |
+| BZ=F | $88.32 | -2.53% | 1,379 | 2026-12-22T06:45:08+00:00 | [行情来源](<https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&range=3mo&includePrePost=false>) |
 
 期货不等于现货；合约换月可能影响价格及收益可比性。
 
@@ -34,16 +34,16 @@ Yahoo 当日涨幅榜最多 250 个样本中符合条件的前 10
 
 | # | 股票 | 收盘价 | 涨幅 | 成交量 | 成交额 / 美元 | 市值 / 美元 | 催化 / 来源 |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | LBTYB · Liberty Global Ltd. | $17.00 | +22.30% | 32,630 | $554,710.00（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $5,650,659,328.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 2 | RGTI · Rigetti Computing, Inc. | $13.21 | +17.42% | 36,279,731 | $479,255,246.51（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $4,528,163,328.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 3 | QNT · Quantinuum Inc. | $67.70 | +16.24% | 6,433,518 | $435,549,168.60（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $18,136,438,784.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 4 | ANT · Anthropic, PBC | $155.07 | +12.78% | 560,163,127 | $86,864,496,103.89（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,072,765,399,040.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 5 | FLY · Firefly Aerospace Inc. | $21.27 | +12.24% | 4,653,403 | $98,977,881.81（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $3,653,246,720.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 6 | QBTS · D-Wave Quantum Inc. | $10.42 | +11.80% | 31,380,995 | $326,989,967.90（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $3,960,256,512.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 7 | DAN · Dana Incorporated | $20.95 | +11.67% | 7,563,789 | $158,461,379.55（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,043,191,040.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 8 | IONQ · IonQ, Inc. | $36.72 | +11.10% | 41,716,179 | $1,531,818,092.88（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $16,997,023,744.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 9 | RBRK · Rubrik, Inc. | $131.25 | +9.67% | 7,136,630 | $936,682,687.50（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $27,454,056,448.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
-| 10 | APP · AppLovin Corporation | $491.71 | +9.25% | 13,204,846 | $6,492,954,826.66（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $162,914,369,536.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 1 | AGLT · Agility Robotics, Inc. | $16.17 | +19.87% | 8,888,105 | $143,720,657.85（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $3,914,593,536.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 2 | ASTS · AST SpaceMobile, Inc. | $32.83 | +16.75% | 54,556,294 | $1,791,083,132.02（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $13,155,901,440.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 3 | LYNX · Lyntris Inc. | $17.49 | +15.67% | 1,586,361 | $27,745,453.89（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,027,954,688.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 4 | HAWK · HawkEye 360, Inc. | $23.00 | +12.69% | 4,558,876 | $104,854,148.00（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,284,298,496.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 5 | RIVN · Rivian Automotive, Inc. | $13.86 | +10.26% | 45,438,364 | $629,775,725.04（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $20,511,299,584.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 6 | PBLS · Parabilis Medicines, Inc. | $38.73 | +9.38% | 1,704,455 | $66,013,542.15（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $4,851,235,328.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 7 | SDGR · Schrödinger, Inc. | $26.72 | +9.37% | 1,593,945 | $42,590,210.40（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $2,006,078,592.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 8 | XE · X-Energy, Inc. | $10.39 | +9.25% | 24,689,883 | $256,527,884.37（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $4,222,144,000.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 9 | NOVT · Novanta Inc. | $143.16 | +9.15% | 700,490 | $100,282,148.40（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $5,414,577,664.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
+| 10 | CSGP · CoStar Group, Inc. | $33.13 | +8.77% | 6,182,307 | $204,819,830.91（收盘/最新常规报价乘以成交量的估算，并非实际逐笔成交额） | $13,329,436,672.00 | 未核实；不因涨幅推断上涨原因 · [行情来源](<https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=250>) |
 
 - 仅为 Yahoo day\_gainers 有限样本，不能称为过滤后的全市场前 10。
 - EQUITY 分类包含普通股和 ADR，但不能完全识别优先股等特殊证券；需核查证券类型。
